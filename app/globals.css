@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --background: 15 15 15;
+  --foreground: 240 240 255;
+}
+
+body {
+  @apply bg-slate-900 text-slate-100 antialiased;
+}
